@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:block",
+  "pools": [
+    {
+      "bonus_rolls": 0.0,
+      "conditions": [
+        {
+          "condition": "overhere:ora1"
+        }
+      ],
+      "entries": [
+        {
+          "type": "minecraft:block",
+          "name": "overhere:ora1"
+        }
+      ],
+      "rolls": 1.0
+    }
+  ],
+  "random_sequence": "overhere:blocks/ora1"
+}

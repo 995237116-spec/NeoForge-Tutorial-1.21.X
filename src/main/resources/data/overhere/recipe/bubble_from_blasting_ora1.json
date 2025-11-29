@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:smelting",
+  "category": "misc",
+  "cookingtime": 2,
+  "experience": 9,
+  "group": "bubble",
+  "ingredient":
+  {
+    "item":"overhere:stone2"
+  },
+  "result":
+  {
+    "count": 1,
+    "id": "overhere:bubble"
+  }
+}
